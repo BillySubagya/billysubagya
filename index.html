@@ -1,166 +1,258 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Billy Subagya</title>
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal Portfolio - My Projects, My Tools and Creative Works.">
+    <title>Billy Subagya</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 <body>
 
-<!-- LOADER -->
-<div class="loader-wrap">
-  <div class="loader">
-    <span></span>
-    <span></span>
-    <span></span>
-  </div>
-</div>
+    <div class="background-shape shape-one"></div>
+    <div class="background-shape shape-two"></div>
 
-<header class="navbar glass">
-  <div class="logo">BillySubagya</div>
 
-  <div class="nav-actions">
-    <!-- Hamburger -->
-    <button class="hamburger" id="hamburger">
-      <i class="fa-solid fa-bars"></i>
-    </button>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <a href="#" class="logo">Billy<span>Subagya.</span></a>
 
-    <!-- Dark Mode -->
-    <button class="dark-toggle" id="darkToggle">
-      <i class="fa-solid fa-moon"></i>
-    </button>
-  </div>
+        <div class="nav-links">
+            <a href="#projects">Projects</a>
+            <a href="#tools">Tools</a>
+            <a href="#contact">Contact</a>
+        </div>
 
-  <nav class="nav-menu" id="navMenu">
-    <a href="#">Beranda</a>
-    <a href="#">My Project</a>
-    <a href="#">Tools</a>
-    <a href="#">Assets</a>
-    <a href="#">About</a>
-    <a href="#">Contact</a>
-  </nav>
-</header>
-<section class="hero">
-  <div class="hero-left reveal">
-    <h1>Solving <span>modern problems</span><br>through design</h1>
-    <p>I help brands grow with UI/UX design, web development, and creative solutions.</p>
-    <button class="btn">Hire Me</button>
-  </div>
-  <div class="hero-right reveal">
-    <div class="photo-wrap">
-      <img src="billy.png" class="parallax" data-speed="2">
-    </div>
-  </div>
-</section>
+        
+        <div class="nav-actions">
 
-<!-- SKILLS -->
-<section class="skills">
-  <div class="card glass reveal">
-    <i class="fa-solid fa-pen-ruler"></i>
-    <h3>UI/UX Design</h3>
-    <p>Modern, clean, and user-friendly design solutions.</p>
-    <div class="progress" style="--value:80%"></div>
-  </div>
+            <button class="theme-toggle" id="themeToggle"
+                    type="button"
+                    aria-label="Aktifkan mode malam"
+                    title="Ganti tema">
+                <i class="fas fa-moon"></i>
+            </button>
+            
 
-  <div class="card glass reveal">
-    <i class="fa-solid fa-camera-retro"></i>
-    <h3>Digital Creator</h3>
-    <p>Creative content for social media and digital platforms.</p>
-    <div class="progress" style="--value:70%"></div>
-  </div>
+            <a href="#projects" class="nav-button">
+                Explore My Work
+                <i class="fas fa-arrow-up-right-from-square"></i>
+            </a>
 
-  <div class="card glass reveal">
-    <i class="fa-solid fa-palette"></i>
-    <h3>Graphics Design</h3>
-    <p>Logos, posters, and branding assets with unique style.</p>
-    <div class="progress" style="--value:90%"></div>
-  </div>
+        </div>
 
-  <div class="card glass reveal">
-    <i class="fa-solid fa-film"></i>
-    <h3>Editor</h3>
-    <p>Photo & video editing with professional tools.</p>
-    <div class="progress" style="--value:85%"></div>
-  </div>
-</section>
+    </nav>
 
-<!-- PROJECTS -->
-<section class="projects" id="projects">
-  <h2 class="reveal">My Projects</h2>
-  <div class="project-grid">
 
-    <a href="uiux.html" class="project glass reveal">
-      <img src="thumb-uiux.png" class="thumb">
-      <h3>UI/UX Design</h3>
-    </a>
+    <!-- HERO -->
+    <header class="hero">
 
-    <a href="creator.html" class="project glass reveal">
-      <img src="myprojects/thumb-creator.png" class="thumb">
-      <h3>Digital Creator</h3>
-    </a>
+        <div class="hero-content">
+            <span class="hero-label">
+                <span class="status-dot"></span>
+                Welcome to My Creative Space
+            </span>
 
-    <a href="graphic.html" class="project glass reveal">
-      <img src="thumb-graphic.png" class="thumb">
-      <h3>Graphics Design</h3>
-    </a>
+            <h1>
+                Creativity Meets<br>
+                <span>Digital Experience.</span>
+            </h1>
 
-    <a href="editor.html" class="project glass reveal">
-      <img src="thumb-editor.png" class="thumb">
-      <h3>Editor</h3>
-    </a>
+            <p>
+                A collection of my creative projects, digital works,
+                design explorations, and editing experiences.
+                Explore what I create and the tools behind my work.
+            </p>
 
-  </div>
-</section>
+            <a href="#projects" class="primary-button">
+                Explore Projects <i class="fas fa-arrow-down"></i>
+            </a>
 
-<!-- TOOLS -->
-<section class="tools" id="tools">
-  <h2 class="reveal">My Tools</h2>
-  <div class="tool-icons">
+            <a href="https://drive.google.com/file/d/1HeEOvSBj_ivHBllIre8bXslUIlEEd1Pb/view?usp=drive_link" class="primary-button"
+            target="_blank"
+            rel="noopener noreferrer">
+                <i class="fas fa-download"></i>
+                Download CV
+            </a>
+        </div>
 
-    <div class="tool glass reveal"><img src="mytools/icon 1.png"></div>
-    <div class="tool glass reveal"><img src="mytools/icon 2.png"></div>
-    <div class="tool glass reveal"><img src="mytools/icon 3.png"></div>
-    <div class="tool glass reveal"><img src="mytools/icon 4.png"></div>
-    <div class="tool glass reveal"><img src="mytools/icon 5.png"></div>
-    <div class="tool glass reveal"><img src="mytools/icon 6.png"></div>
+        <div class="hero-visual">
+            <div class="profile-card">
+                <div class="profile-image">
+                    <img src="assets/billy.png" alt="Profile">
+                </div>
+                <div class="profile-caption">
+                    <span>CREATIVE PORTFOLIO</span>
+                    <h3>Design. Create. Inspire.</h3>
+                </div>
+                <div class="floating-icon icon-1"><i class="fas fa-pen-nib"></i></div>
+                <div class="floating-icon icon-2"><i class="fas fa-code"></i></div>
+                <div class="floating-icon icon-3"><i class="fas fa-video"></i></div>
+            </div>
+        </div>
+    </header>
 
-  </div>
-</section>
+    <!-- PROJECTS -->
+    <section class="projects-section" id="projects">
+        <div class="section-heading">
+            <div>
+                <span class="section-label">MY CREATIVE WORK</span>
+                <h2>My Projects<span>.</span></h2>
+            </div>
+            <p>Explore my creative journey through different fields of digital creativity.</p>
+        </div>
 
-<footer class="footer">
-  <div class="footer-inner">
-    <div class="footer-col">
-      <h4>Quick Links</h4>
-      <a href="#">Home</a>
-      <a href="#">My Project</a>
-      <a href="#">Tools</a>
-      <a href="#">Assets</a>
-      <a href="#">About</a>
-      <a href="#">Contact</a>
-    </div>
+        <div class="projects-grid">
 
-    <div class="footer-col center">
-      <h4>My Sosmed</h4>
-      <div class="socials">
-        <a href="https://web.facebook.com/profile.php?id=100008582203866"><i class="fab fa-facebook-f"></i></a>
-        <a href="https://www.instagram.com/billy.subagya/"><i class="fab fa-instagram"></i></a>
-        <a href="https://www.tiktok.com/@billysubagya"><i class="fab fa-tiktok"></i></a>
-        <a href="https://www.youtube.com/@billysubagya2353"><i class="fab fa-youtube"></i></a>
-        <a href="https://www.linkedin.com/in/billy-subagya-1718b5205/"><i class="fab fa-linkedin-in"></i></a>
-        <a href="https://github.com/BillySubagya"><i class="fab fa-github"></i></a>
-      </div>
-    </div>
+            <!-- <a href="uiux.html" class="project-card">
+                <div class="project-number">01 / DESIGN</div>
+                <div class="project-icon">
+                    <i class="fas fa-layer-group"></i>
+                </div>
+                <div class="project-info">
+                    <h3>UI/UX Design</h3>
+                    <p>Interface design, user experience, and digital product exploration.</p>
+                    <span class="project-link">Explore Project <i class="fas fa-arrow-right"></i></span>
+                </div>
+            </a> -->
 
-    <div class="footer-col right">
-      <h4>Copyright</h4>
-      <p>© 2026 All rights reserved.</p>
-    </div>
-  </div>
-</footer>
+            <a href="creator.html" class="project-card">
+                <div class="project-number">02 / CONTENT</div>
+                <div class="project-icon">
+                    <i class="fas fa-camera-retro"></i>
+                </div>
+                <div class="project-info">
+                    <h3>Digital Creator</h3>
+                    <p>Creative content, social media visuals, and digital storytelling.</p>
+                    <span class="project-link">Explore Project <i class="fas fa-arrow-right"></i></span>
+                </div>
+            </a>
 
-<script src="script.js"></script>
+            <a href="graphic.html" class="project-card">
+                <div class="project-number">03 / VISUAL</div>
+                <div class="project-icon">
+                    <i class="fas fa-palette"></i>
+                </div>
+                <div class="project-info">
+                    <h3>Graphics Design</h3>
+                    <p>Posters, banners, branding, and visual communication.</p>
+                    <span class="project-link">Explore Project <i class="fas fa-arrow-right"></i></span>
+                </div>
+            </a>
+
+            <a href="editor.html" class="project-card">
+                <div class="project-number">04 / VIDEO</div>
+                <div class="project-icon">
+                    <i class="fas fa-film"></i>
+                </div>
+                <div class="project-info">
+                    <h3>Editor</h3>
+                    <p>Video editing, motion visuals, and creative production.</p>
+                    <span class="project-link">Explore Project <i class="fas fa-arrow-right"></i></span>
+                </div>
+            </a>
+
+        </div>
+    </section>
+
+    <!-- TOOLS -->
+    <section class="tools-section" id="tools">
+        <div class="section-heading">
+            <div>
+                <span class="section-label">MY WORKING ENVIRONMENT</span>
+                <h2>My Tools<span>.</span></h2>
+            </div>
+            <p>Applications and creative tools I use to bring ideas to life.</p>
+        </div>
+
+        <div class="tools-container">
+
+            <div class="tool-item">
+                <img src="assets/1.png" alt="Visual Studio Code">
+                <h4>VS Code</h4>
+            </div>
+
+            <div class="tool-item">
+                <img src="assets/2.png" alt="Adobe XD">
+                <h4>Adobe XD</h4>
+            </div>
+
+            <div class="tool-item">
+                <img src="assets/3.png" alt="Photoshop">
+                <h4>Photoshop</h4>
+            </div>
+
+            <div class="tool-item">
+                <img src="assets/4.png" alt="Illustrator">
+                <h4>Illustrator</h4>
+            </div>
+
+            <div class="tool-item">
+                <img src="assets/5.png" alt="Premiere Pro">
+                <h4>Premiere Pro</h4>
+            </div>
+
+            <div class="tool-item">
+                <img src="assets/6.png" alt="PixelLab">
+                <h4>PixelLab</h4>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contact">
+        <div class="footer-main">
+
+            <div class="footer-brand">
+                <a href="#" class="logo">Billy<span>Subagya.</span></a>
+                <p>
+                    Turning ideas into meaningful digital experiences.
+                    Thanks for visiting my creative space.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="#">Home</a>
+                <a href="#projects">My Projects</a>
+                <a href="#tools">My Tools</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="footer-social">
+                <h3>My Social Media</h3>
+                <div class="social-icons">
+                    <a href="https://web.facebook.com/profile.php?id=100008582203866" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/billy.subagya/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@billysubagya" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    <a href="https://www.youtube.com/@billysubagya2353" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="https://www.linkedin.com/in/billy-subagya-1718b5205/" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/BillySubagya" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                © <span id="year"></span> Billy's Portfolio. All Rights Reserved.
+            </p>
+            <p>Designed by Billy Subagya.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
